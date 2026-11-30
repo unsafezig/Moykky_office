@@ -591,6 +591,15 @@ export function ExcelShell({
 }: ExcelShellProps): React.JSX.Element {
   const { t } = useI18n()
   const [activeTab, setActiveTab] = useState<RibbonTab>('Home')
+  // Windows-only File tab (Excel + docs/slides parity): a dropdown menu, not a
+  // tab body — file commands live in the native menu on macOS. Print/Export
+  // stay out until plumbable here (printHost/export live in the parent App).
+  const [fileOpen, setFileOpen] = useState(false)
+  const fileWrapRef = useRef<HTMLDivElement | null>(null)
+  useDismissablePopover(fileOpen, () => setFileOpen(false), {
+    inside: () => [fileWrapRef.current],
+  })
+  useEscapeClose(fileOpen, () => setFileOpen(false))
   const collapse = useRibbonCollapse('ai-sheets-ribbon-collapsed', {
     collapse: t('appRibbonCollapse'),
     expand: t('appRibbonExpand'),
@@ -913,6 +922,63 @@ export function ExcelShell({
           aria-label={t('appScopeWorkbook')}
           onDoubleClick={collapse.onTabsDoubleClick}
         >
+          {!IS_MAC && (
+            <div className="file-tab-wrap" ref={fileWrapRef}>
+              <button
+                type="button"
+                className={`ribbon-tab-file ${fileOpen ? 'open' : ''}`}
+                onClick={() => setFileOpen((v) => !v)}
+              >
+                {t('fileTabFile')}
+              </button>
+              {fileOpen && (
+                <div data-rb-panel="" className="file-menu">
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setFileOpen(false)
+                      onOpenWorkbook()
+                    }}
+                  >
+                    {t('fileMenuOpen')} <span className="file-menu-key">Ctrl+O</span>
+                  </button>
+                  <button
+                    type="button"
+                    disabled={!canSave}
+                    onClick={() => {
+                      setFileOpen(false)
+                      onSave()
+                    }}
+                  >
+                    {t('fileMenuSave')} <span className="file-menu-key">Ctrl+S</span>
+                  </button>
+                  <button
+                    type="button"
+                    disabled={!canSaveAs}
+                    onClick={() => {
+                      setFileOpen(false)
+                      onSaveAs()
+                    }}
+                  >
+                    {t('appSaveAs')} <span className="file-menu-key">Ctrl+Shift+S</span>
+                  </button>
+                  <button
+                    type="button"
+                    className="qa-name-with-ai"
+                    data-tip={t('aiNameFile')}
+                    aria-label={t('aiNameFile')}
+                    disabled={!canSaveAs}
+                    onClick={() => {
+                      setFileOpen(false)
+                      onNameWithAi()
+                    }}
+                  >
+                    {t('aiNameFile')}
+                  </button>
+                </div>
+              )}
+            </div>
+          )}
           <button
             type="button"
             className="qa-btn"

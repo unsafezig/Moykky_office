@@ -787,9 +787,7 @@ MIT/Apache-2.0/BSD-3-Clause/OFL.
 
 ## רישיון
 
-GenOffice מופצת ברישיון [Apache License 2.0](../../LICENSE), עם חריג אחד:
-התיקייה `ee/` שמורה למודולים עסקיים (enterprise) עתידיים, והיא כפופה
-ל-[GenOffice Enterprise License](../../ee/LICENSE).
+GenOffice מופצת ברישיון [Apache License 2.0](../../LICENSE).
 
 השמות והלוגואים GenOffice ו-Genspark הם סימנים מסחריים של Mainfunc, Inc.
 רישיון Apache-2.0 אינו מעניק הרשאה לשימוש בהם (ראו סעיף 6); על forks

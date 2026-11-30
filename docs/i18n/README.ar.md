@@ -790,9 +790,7 @@ MIT/Apache-2.0/BSD-3-Clause/OFL.
 
 ## الترخيص
 
-يخضع GenOffice لترخيص [Apache License 2.0](../../LICENSE)، مع استثناء واحد:
-دليل `ee/` محجوز لوحدات المؤسسات (enterprise) المستقبلية ويخضع لـ
-[GenOffice Enterprise License](../../ee/LICENSE).
+يخضع GenOffice لترخيص [Apache License 2.0](../../LICENSE).
 
 اسما وشعارا GenOffice و Genspark هما علامتان تجاريتان مملوكتان لشركة
 Mainfunc, Inc. لا يمنح ترخيص Apache-2.0 إذنًا باستخدامهما (راجع البند 6)؛

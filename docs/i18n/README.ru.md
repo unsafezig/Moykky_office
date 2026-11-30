@@ -833,9 +833,7 @@ MIT/Apache-2.0/BSD-3-Clause/OFL.
 
 ## Лицензия
 
-GenOffice распространяется по лицензии [Apache License 2.0](../../LICENSE),
-с одним исключением: каталог `ee/` зарезервирован для будущих корпоративных
-модулей и покрывается [GenOffice Enterprise License](../../ee/LICENSE).
+GenOffice распространяется по лицензии [Apache License 2.0](../../LICENSE).
 
 Названия и логотипы GenOffice и Genspark являются товарными знаками Mainfunc,
 Inc. Лицензия Apache-2.0 не даёт права использовать их (см. раздел 6);

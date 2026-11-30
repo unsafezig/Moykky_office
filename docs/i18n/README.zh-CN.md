@@ -722,8 +722,7 @@ MIT/Apache-2.0/BSD-3-Clause/OFL 许可。
 
 ## 许可证
 
-GenOffice 采用 [Apache License 2.0](../../LICENSE) 许可，仅有一处例外：`ee/`
-目录为未来的企业模块预留，受 [GenOffice 企业许可证](../../ee/LICENSE) 约束。
+GenOffice 采用 [Apache License 2.0](../../LICENSE) 许可。
 
 GenOffice 和 Genspark 的名称与标识是 Mainfunc, Inc. 的商标。Apache-2.0 许可证
 并不授予使用它们的权利（见第 6 节）；分叉项目请使用自己的品牌。

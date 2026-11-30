@@ -791,9 +791,7 @@ GenOffice는 다음의 오픈소스 프로젝트가 없었다면 만들어질 �
 ## 라이선스
 
 GenOffice는 [Apache License 2.0](../../LICENSE)에 따라 라이선스가
-부여됩니다. 단, `ee/` 디렉터리는 향후 엔터프라이즈 모듈을 위해
-예약되어 있으며 [GenOffice Enterprise License](../../ee/LICENSE)가
-적용됩니다.
+부여됩니다.
 
 GenOffice와 Genspark의 이름과 로고는 Mainfunc, Inc.의 상표입니다.
 Apache-2.0 라이선스는 이를 사용할 권리를 부여하지 않으며(6항 참고),

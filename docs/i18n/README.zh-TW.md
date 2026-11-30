@@ -803,9 +803,7 @@ MIT/Apache-2.0/BSD-3-Clause/OFL 授權。
 
 ## 授權
 
-GenOffice 採用 [Apache License 2.0](../../LICENSE) 授權，唯一例外是
-`ee/` 目錄，該目錄保留給未來的企業模組，適用
-[GenOffice 企業授權](../../ee/LICENSE)。
+GenOffice 採用 [Apache License 2.0](../../LICENSE) 授權。
 
 GenOffice 與 Genspark 的名稱與標誌皆為 Mainfunc, Inc. 的商標。
 Apache-2.0 授權並未授予使用這些商標的權利（詳見第 6 節）；

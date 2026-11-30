@@ -679,8 +679,7 @@ MIT/Apache-2.0/BSD-3-Clause/OFL हैं।
 ## लाइसेंस
 
 GenOffice को [Apache License 2.0](../../LICENSE) के तहत लाइसेंस किया गया
-है, एक अपवाद के साथ: `ee/` डायरेक्टरी भविष्य के एंटरप्राइज़ मॉड्यूल्स के लिए
-रिज़र्व है और [GenOffice Enterprise License](../../ee/LICENSE) के तहत आती है।
+है।
 
 GenOffice और Genspark के नाम व लोगो, Mainfunc, Inc. के ट्रेडमार्क हैं।
 Apache-2.0 लाइसेंस इनके इस्तेमाल की अनुमति नहीं देता (सेक्शन 6 देखें);

@@ -739,9 +739,7 @@ függőség MIT/Apache-2.0/BSD-3-Clause/OFL licencű.
 
 ## Licenc
 
-A GenOffice az [Apache License 2.0](../../LICENSE) licenc alatt érhető el, egy
-kivétellel: az `ee/` könyvtár a jövőbeli vállalati moduloknak van fenntartva,
-és a [GenOffice Enterprise License](../../ee/LICENSE) hatálya alá tartozik.
+A GenOffice az [Apache License 2.0](../../LICENSE) licenc alatt érhető el.
 
 A GenOffice és a Genspark nevek és logók a Mainfunc, Inc. védjegyei. Az
 Apache-2.0 licenc nem ad engedélyt a használatukra (lásd a 6. szakaszt); a

@@ -823,9 +823,7 @@ MIT/Apache-2.0/BSD-3-Clause/OFL lisanslıdır.
 
 ## Lisans
 
-GenOffice, tek bir istisnayla [Apache License 2.0](../../LICENSE) altında
-lisanslanmıştır: `ee/` dizini gelecekteki kurumsal modüller için ayrılmıştır ve
-[GenOffice Enterprise License](../../ee/LICENSE) kapsamındadır.
+GenOffice, [Apache License 2.0](../../LICENSE) altında lisanslanmıştır.
 
 GenOffice ve Genspark adları ile logoları Mainfunc, Inc.'in ticari
 markalarıdır. Apache-2.0 lisansı bunları kullanma izni vermez (bkz. 6. bölüm);

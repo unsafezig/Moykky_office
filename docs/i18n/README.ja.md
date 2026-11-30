@@ -708,9 +708,7 @@ MIT/Apache-2.0/BSD-3-Clause/OFL のいずれかです。
 
 ## ライセンス
 
-GenOffice は [Apache License 2.0](../../LICENSE) のもとでライセンスされていますが、1 つ例外
-があります：`ee/` ディレクトリは将来のエンタープライズモジュール用に予約されており、
-[GenOffice Enterprise License](../../ee/LICENSE) が適用されます。
+GenOffice は [Apache License 2.0](../../LICENSE) のもとでライセンスされています。
 
 GenOffice および Genspark の名称とロゴは Mainfunc, Inc. の商標です。Apache-2.0 ライセンスは
 これらの使用を許諾するものではありません（セクション 6 を参照）。フォークする場合は、独自の

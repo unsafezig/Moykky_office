@@ -828,10 +828,7 @@ MIT/Apache-2.0/BSD-3-Clause/OFL.
 
 ## Lesen
 
-GenOffice dilesenkan di bawah [Apache License 2.0](../../LICENSE), dengan
-satu kekecualian: direktori `ee/` dikhususkan untuk modul perusahaan pada
-masa hadapan dan dilindungi oleh
-[Lesen Perusahaan GenOffice](../../ee/LICENSE).
+GenOffice dilesenkan di bawah [Apache License 2.0](../../LICENSE).
 
 Nama dan logo GenOffice serta Genspark adalah tanda dagangan Mainfunc, Inc.
 Lesen Apache-2.0 tidak memberikan kebenaran untuk menggunakannya (lihat

@@ -809,9 +809,7 @@ MIT/Apache-2.0/BSD-3-Clause/OFL.
 
 ## Licence
 
-GenOffice je licencován pod [Apache License 2.0](../../LICENSE), s jednou
-výjimkou: adresář `ee/` je vyhrazen pro budoucí podnikové moduly a je kryt
-[GenOffice Enterprise License](../../ee/LICENSE).
+GenOffice je licencován pod [Apache License 2.0](../../LICENSE).
 
 Názvy a loga GenOffice a Genspark jsou ochranné známky společnosti Mainfunc,
 Inc. Licence Apache-2.0 neuděluje oprávnění je používat (viz oddíl 6); forky

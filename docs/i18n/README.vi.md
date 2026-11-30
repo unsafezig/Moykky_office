@@ -883,10 +883,7 @@ MIT/Apache-2.0/BSD-3-Clause/OFL.
 
 ## Giấy phép
 
-GenOffice được cấp phép theo [Giấy phép Apache
-2.0](../../LICENSE), với một ngoại lệ: thư mục `ee/` được dành cho các mô
-đun doanh nghiệp tương lai và chịu sự điều chỉnh của [GenOffice Enterprise
-License](../../ee/LICENSE).
+GenOffice được cấp phép theo [Giấy phép Apache 2.0](../../LICENSE).
 
 Tên và logo GenOffice và Genspark là nhãn hiệu của Mainfunc, Inc. Giấy phép
 Apache-2.0 không cấp quyền sử dụng chúng (xem mục 6); các fork nên dùng

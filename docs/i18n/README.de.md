@@ -837,10 +837,7 @@ Laufzeitabhängigkeiten stehen unter MIT/Apache-2.0/BSD-3-Clause/OFL.
 
 ## Lizenz
 
-GenOffice steht unter der [Apache License 2.0](../../LICENSE), mit einer
-Ausnahme: Das Verzeichnis `ee/` ist für zukünftige Enterprise-Module
-reserviert und unterliegt der
-[GenOffice Enterprise License](../../ee/LICENSE).
+GenOffice steht unter der [Apache License 2.0](../../LICENSE).
 
 Die Namen und Logos GenOffice und Genspark sind Marken von Mainfunc, Inc.
 Die Apache-2.0-Lizenz gewährt keine Berechtigung zu ihrer Nutzung (siehe
